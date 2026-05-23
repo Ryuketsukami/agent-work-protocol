@@ -1,9 +1,14 @@
+<p align="center">
+  <img src="protocol.svg" alt="Agent Work Protocol" width="100%" />
+</p>
+
 # Agent Work Protocol
 
 > An always-on operating protocol for coding agents. Build only what was asked,
 > surface ambiguity instead of guessing, scale process to the size of the task,
 > and verify before claiming.
 
+[![validate](https://github.com/Ryuketsukami/agent-work-protocol/actions/workflows/validate.yml/badge.svg)](https://github.com/Ryuketsukami/agent-work-protocol/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-d97757.svg)](https://docs.claude.com/en/docs/claude-code)
 
