@@ -1,0 +1,14 @@
+{
+  "name": "agent-work-protocol",
+  "owner": {
+    "name": "Ryuketsukami",
+    "url": "https://github.com/Ryuketsukami"
+  },
+  "plugins": [
+    {
+      "name": "agent-work-protocol",
+      "source": "./",
+      "description": "An always-on operating protocol for coding agents, injected into every session via a SessionStart hook."
+    }
+  ]
+}

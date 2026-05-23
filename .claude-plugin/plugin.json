@@ -1,0 +1,21 @@
+{
+  "name": "agent-work-protocol",
+  "version": "1.0.0",
+  "description": "An always-on operating protocol for coding agents: build only what's asked, surface ambiguity as Q/A/P/E/X, scale process to task size, and verify before claiming. Injected into every session via a SessionStart hook.",
+  "author": {
+    "name": "Ryuketsukami",
+    "url": "https://github.com/Ryuketsukami"
+  },
+  "homepage": "https://github.com/Ryuketsukami/agent-work-protocol",
+  "repository": "https://github.com/Ryuketsukami/agent-work-protocol",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "agent",
+    "protocol",
+    "workflow",
+    "hooks",
+    "agentic-coding",
+    "guardrails"
+  ]
+}
